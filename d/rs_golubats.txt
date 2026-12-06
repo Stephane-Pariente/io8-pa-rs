@@ -1,0 +1,26 @@
+@rs_golubats|44.5|21.3|rs|Голубац
+Атос|mh||8||||213|1ef|o
+Danubius|h|||Језерска звезда 58|||20t|1ep|o
+Guest House Bajka|h||||||1lu|2c8|o
+Jenic Rooms|mh||||||18g|304|o
+Kovan Cabin|mh||||||20p|1cp|o
+Prenociste|mh||||||12v|4pf|o
+Srebrno jezero|h|||Шеталичка 5|||216|1dp|o
+Vila Lago|mo|||Језерска 67|||21k|1ed|o
+Голубачки град|h|||Голубачки трг 4|||16t|2j9|o
+Дедине|mh||||||174|2q7|o
+Дунавски рај|h|||Друго београдско сокаче 44|||1ju|2at|o
+Златна рибица|h|||Цара Душана 28|12223||16x|2ib|o
+Мотел Јоргован|mo|||Ридан 16|||18e|2zw|o
+Цветковић|mh||||||133|4qx|o
+Apartman i Prenoćište Aleksandar|ap||||||168|2kq|mo
+Hôtel (nom non renseigné)|h||||||133|4qs|mo
+Ilić Apartmani|ap|||Карађорђева 43|12223||16a|2ll|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1l9|2d1|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18e|302|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ac|2ee|mo
+Mom's House|ap||||||16o|2iq|mo
+Nena|ap|||Призренска 2|||21i|1o5|mo
+Villa i SPA Stević|ap|||Језерска 59|||21j|1el|mo
+Брвнара|ap||||||21b|1gd|mo
+Миловановић|ch||||||21a|1bc|mo

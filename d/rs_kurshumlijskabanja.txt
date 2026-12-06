@@ -1,0 +1,5 @@
+@rs_kurshumlijskabanja|42.9|21.1|rs|Куршумлијска Бања
+Hotel Planinka Kuršumlijska Banja|h|||Нушићева 18|18435||17s|162|o
+Мотел Радан|mo|||Заселак Дом на Радану 16|||rs|3g4|o
+Хотел Радан|h||||||142|2bg|o
+Hôtel (nom non renseigné)|h|||17 српских бригада 29|||13z|2bb|mo

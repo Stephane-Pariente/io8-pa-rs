@@ -1,0 +1,4 @@
+@rs_krusevac|43.3|21.2|rs|Krusevac
+Idila|h|||Јастребачки пут 740|37000||10t|1b0|o
+Trayal|h|||Јастребачки пут 738|37000||111|1aw|o
+Hôtel (nom non renseigné)|h|||Јастребачки пут 709|||11b|1b9|mo

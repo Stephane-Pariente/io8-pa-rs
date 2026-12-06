@@ -1,0 +1,11 @@
+@rs_apatin|45.3|18.8|rs|Апатин
+Чарда Златна круна|mo||10|Иве Лоле Рибара 32|||2uz|1bb|o
+Кућа Амазонија|mo||2|Дравска 6|25260||2qj|1d8|o
+Lovačka kuća „Kamarište”|mh||||||1e2|299|o
+Utazás-Apartmanbérlés|mh||||||1rd|2lw|o
+Zelena bašta|mh||||||1sr|3e7|o
+Хотел Парк|h||||||2vp|1d8|o
+Blue Apartment|ap|||Огњена Прице 3|||2ux|1fs|mo
+Hôtel (nom non renseigné)|h||||||2ws|1sb|mo
+Hôtel (nom non renseigné)|h||||||1mo|2f8|mo
+Motel (nom non renseigné)|mo||||||2x2|1an|mo

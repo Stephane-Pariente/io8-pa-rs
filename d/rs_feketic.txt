@@ -1,0 +1,17 @@
+@rs_feketic|45.4|19.3|rs|Feketić
+Bačka|h|||Маршала Тита 94|21460||1bf|2mr|o
+CFK „Drago Jovović”|h|||Панонска 2|21460||1cb|2oz|o
+Motel|mo||||||2bw|2x3|o
+Motel RodicMB|mo||||||1jt|1xk|o
+Nagy Zsolt|mh||||||3he|3nw|o
+Olivera City Apartmani|ah||||||13s|3re|o
+Roadstar Motel|mo||||||1qi|34j|o
+Rona|ah||||||3gp|3lk|o
+Vadászotthon|mh||||||3hi|3o9|o
+Villa Pipacs|h|||Maršala Tita 62|24323||1zl|354|o
+Бисер|h|||Трг маршала Тита 6|||2pb|1pg|o
+Мотел Црвенка|mo||||||21f|14b|o
+Мотел „Браћа Мандић”|mo|||Др Давида Грубија 115|||u0|39w|o
+Appartement touristique (nom non renseigné)|ap|||Карађорђева 13|||35l|2lv|mo
+Chalet (nom non renseigné)|ch||||||203|15e|mo
+Hôtel (nom non renseigné)|h||||||3j6|2jh|mo

@@ -1,0 +1,12 @@
+@rs_negotin|43.9|22.4|rs|Negotin
+Vila DeLux|h||20|Генерала Љубише Стојимировића 22|19300||2lb|z3|o
+Beograd|h|||Трг Стевана Мокрањца 7|||2il|109|o
+Guesthouse Stanisavljevic|mh|2|||||2j4|10t|o
+Hostel 019|ah||||||2jl|10o|o
+Hotel Inex Krajina|h|3||Трг Ђорђа Станојевића 21|||2jv|101|o
+Jovanovic Rogljevo Guest House|mh|||Карађорђева 21|19318||1qn|18h|o
+Restaurant Jas|mh|||Књегиње Јулије Обреновић 15|||2so|wv|o
+Vila Kristina|h|||Доситеја Новаковића 2|19300||2ml|10l|o
+Vila Milenovic|mh||||||1h0|16z|o
+Ангелинин конак|mh||||||38a|14e|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gz|16u|mo

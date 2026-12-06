@@ -1,0 +1,7 @@
+@rs_cuprija|43.8|21.2|rs|Ćuprija
+Apartmani Mihajlovic|mh||||||16o|30h|o
+Biogor|h|||Рударска 42|35234||17b|2zh|o
+Etno kutak Milojevic|h||||||179|2ws|o
+Motel Ravanica|mo|||Autoput bb|35230||124|1ga|o
+Odmaraliste Rakic Sisevac|h||||||17m|2zm|o
+Chalet (nom non renseigné)|ch||||||17n|2zk|mo

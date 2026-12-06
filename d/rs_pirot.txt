@@ -1,0 +1,19 @@
+@rs_pirot|42.9|22.3|rs|Пирот
+Ana Lux|h|4|55|Српских владара 75|||1zb|275|o
+Apart Hotel Zoe|h||6|Цара Душана 14|18300||20e|29p|o
+Balkon Lux|mh||||||2u0|2jd|o
+Dijana|h|4||Барје Чифлик 6|18300||1y6|20l|o
+Domaćinstvo Jovanović|mh||||||23v|3n3|o
+Gazela|h|||Војводе Мишића 29|18300||20j|26g|o
+Kale|ah||||||205|26b|o
+Kuća Mitića|mh|||Паклештица 49|||2d0|3eh|o
+StarA|h|1|||||25v|302|o
+Turkiyem|h||||||1z8|24h|o
+Vesko tvrđava Zavoj|mh||||||2d2|3do|o
+Vila Nemir|mh|||Нови Завој 350|||2ua|2k2|o
+Гали апартамани|h|||Српских владара 127|||1y7|284|o
+Панорама|ah||||||19y|va|o
+Пансион Сања|ap||3||||21b|28m|mo
+Guest House Villa Krstic|ap||||||1yt|2ai|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1sq|2de|mo
+Етно центар Топли До|ap|||Топли до 108|||3e7|2xy|mo

@@ -1,0 +1,9 @@
+@rs_petrovacnamlavi|44.1|21.0|rs|Petrovac na Mlavi
+B&B Drumski Raj|mo||||||10s|1f4|o
+Gazda Dragan|mh|||Српских владара|12300||263|36v|o
+Hotel Medaljon|h||||||126|xp|o
+San marko|h|||Димитрија Катића 9|35210||ys|1jo|o
+Топољар|h|||Краља Петра првог 113|||109|1i4|o
+Hôtel (nom non renseigné)|h||||||1kv|3r1|mo
+Hôtel (nom non renseigné)|h|||Ђуре Јакшића 10|||1jh|3rj|mo
+Hôtel (nom non renseigné)|h|||Кнеза Милоша 36|||10u|1f2|mo

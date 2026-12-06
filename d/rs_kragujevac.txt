@@ -1,0 +1,10 @@
+@rs_kragujevac|43.9|20.5|rs|Kragujevac
+Apartmani Iva Shop|mo||||||uy|377|o
+Hotel Radović|h|||Горњомилановачка 74|||z5|2ry|o
+Rubicon|h||||||ty|38g|o
+Stari Grad|h|||Карађорђева 10|||vh|36x|o
+Зеленгора|h|||Бранка Радичевића 22|||v8|36z|o
+Хотел Крагујевац|h|||Краља Петра првог 18|34000||uh|37q|o
+Maison d'hôtes (nom non renseigné)|mh||||||17z|17n|mo
+Memento Apartman|ap|||Чиче од Романије 3|||uz|348|mo
+Đokić Apartmani|ap||||||v9|35d|mo

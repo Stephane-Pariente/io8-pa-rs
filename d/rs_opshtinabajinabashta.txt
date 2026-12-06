@@ -1,0 +1,39 @@
+@rs_opshtinabajinabashta|43.7|19.2|rs|Општина Бајина Башта
+Garni Hotel Tara|h||18|Солотуша 440|||1hb|2t4|o
+Вила 3М|mh||4|Солотуша 442|31250||1hd|2tc|o
+Apartman Jovanović|mh||||||1ze|1qc|o
+Apartmani Luka|mh||||||1zq|1pe|o
+Apartmani Tarsko Sunce|mh|||Mala reka 261|||1ke|2p1|o
+Kuća Drinska dolina|mh||||||2e4|37a|o
+Mitrovac|h||||||1pk|1pl|o
+Mystic Forest|ah|||Коњска река 104|||1mc|1py|o
+Neca Tara|mh|||Радована Филиповића 6|||1h0|2tf|o
+Odmor na Drini|mh||||||2bc|2v4|o
+Perućac|h|||Растиштански пут 3|||20w|1lr|o
+Planinarski dom Rastište|mh|||Растиште 9|||1wu|17j|o
+Planinski Beg|mh|||Коњска река 206|||1fw|1t4|o
+Tara Hostel & Hiking Center|ah||||||1gw|2qf|o
+Tarweek|h|||Јагоштица 169|||1v8|ud|o
+Vila Tara|mo|||Мала река 204|||1hy|2qx|o
+Zepter Drina|h||||||232|2ub|o
+Јавор|h||||||1g7|2qw|o
+Бели бор|h|||Мала река 215|||1jn|2mc|o
+Дринска кућа|mh|||Овчиња 5a|||2q9|35g|o
+Етно Конак Криви Вир 347|ah||||||2fp|396|o
+Зелена Јела апартмани|mh|||Рача 390|||1js|2hj|o
+Оморика|h|||Креманске косе 12|31257||1fy|2r8|o
+Турист|h|2|||||22h|2rq|o
+Шарган|mo|||Здравка Панића 219|||15b|2xx|o
+Вила Нина Тара|ap||12|Солотуша 416|31257||1hc|2sk|mo
+Apartmani Tarski vuk|ap|||Здравка Селаковића 2|31250||1h6|2t6|mo
+Appartement touristique (nom non renseigné)|ap|||Велетово 1|||15q|2y2|mo
+Bungalows Viola and Detelina|ch||||||1zd|1qg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14p|2ze|mo
+Maison d'hôtes (nom non renseigné)|mh|||Коњска река 71a|||1ic|1lm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14a|2vx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Креманске косе 58|||1h8|2t4|mo
+Motel (nom non renseigné)|mo|||Растиште 169a|||1uu|uh|mo
+Mystic River|ap|||Миленка Тришића Бимбе 7|||257|2uu|mo
+Zorica Travel House|ch||||||22l|2qb|mo
+Вила Искра|ap|||Солотуша 447|||1hh|2sz|mo
+Зелени чардаци|ap|||Тарска 103|||1fx|2n0|mo

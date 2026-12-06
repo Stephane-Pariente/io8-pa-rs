@@ -1,0 +1,17 @@
+@rs_novipazar|42.8|20.2|rs|Novi Pazar
+Atlas|h|||Јошанички кеј 2e|36300||2mf|2h9|o
+Brocat Hotel|h|||Димитрија Туцовића|36300||2qz|2kf|o
+Hotel Ideal delux Novi Pazar|h||||||2pq|2k4|o
+Hotel Palma|h||||||2mj|2h8|o
+Mendi’s Home|mh||||||2j9|2gd|o
+Oxa|h|3|||||2yn|2n1|o
+Restoran Dionis-prenoćišta|mh||||||2pw|2hl|o
+Студентски смештај Нови Пазар|mo|||Јалија|36300||2o8|2iv|o
+Таџ|h|3|||||2mt|2ex|o
+Хотел Врбак|h|||Рифата Бурџевића 1a|||2mi|2fy|o
+Хотел Сопоћани|h|2|||||2fv|1d6|o
+Gugina kuća|ap||||||2o6|2fd|mo
+Hôtel (nom non renseigné)|h||||||2th|2m8|mo
+Lepi|ap|||Миодрага Коматине 24|||2o7|2hn|mo
+Mico Guest House|ap|||Миодрага Јовановића 26b|36300||2ob|2g0|mo
+Motel (nom non renseigné)|mo||||||1gb|12p|mo

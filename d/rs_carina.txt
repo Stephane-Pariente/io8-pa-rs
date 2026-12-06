@@ -1,0 +1,7 @@
+@rs_carina|44.0|19.2|rs|Carina
+Motel Letnjikovac|mo|||Заобилазни пут Зворник-Љубовија 10|||1et|1ce|o
+Pegaz|h|||Маршала Тита 17|||2tk|18u|o
+Гранд|h||||||2t5|19n|o
+Рађевац|mh||||||2tk|18v|o
+Maison d'hôtes (nom non renseigné)|mh||||||2tm|18v|mo
+Sokolske kolibe, Rožanj|ch||||14207||26s|23x|mo

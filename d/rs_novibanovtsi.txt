@@ -1,0 +1,9 @@
+@rs_novibanovtsi|44.7|20.1|rs|Нови Бановци
+Filia|h|3|||||1y3|u3|o
+Motel NB|h|||Земунска 15|22304||1xb|1fc|o
+Motel restoran NB|mo|||Земунска 15|22304||1xb|1fc|o
+Oaza|mo|||Крешина 32|22304||1wk|1f6|o
+Salaš 140|h||||||1o0|17f|o
+Новелла Уно|h|||Светосавска 187|22304||1wr|1eu|o
+Motel (nom non renseigné)|mo|||Батајнички друм 16. део 12|||1f0|1nb|mo
+Апартман Орхидеја|ap||||||21h|1eo|mo

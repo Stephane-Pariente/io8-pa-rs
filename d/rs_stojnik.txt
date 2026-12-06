@@ -1,0 +1,8 @@
+@rs_stojnik|44.3|20.2|rs|Стојник
+Тенеси|mo||4|Добрице Кузмића 30|||16i|33w|o
+Hotel Hyde Hill|h||||||1dn|2j4|o
+Vesna Nesk.|h||||||1pl|2ld|o
+Романса|mo|||Пружатовачка 2|||xs|3ff|o
+Appartement touristique (nom non renseigné)|ap||||||29k|1i6|mo
+Chalet (nom non renseigné)|ch|||Првомајска 114|||17f|2qr|mo
+Hôtel (nom non renseigné)|h|||Викенд насеље Морак 1|11233||1nz|2g7|mo

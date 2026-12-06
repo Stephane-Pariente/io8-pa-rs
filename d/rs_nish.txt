@@ -1,0 +1,55 @@
+@rs_nish|43.0|21.6|rs|Ниш
+Crystal Ice|h||55|Душана Поповића 22|18000||2em|2dl|o
+Етер|h|3|19|Николе Пашића 29|18000||2ga|2ab|o
+Bloom Inn|ah||15|Цара Душана 73|18000||2gd|2c0|o
+Панорама лукс|h||8|Светолика Ранковића 51b|18000||2cb|28p|o
+City Centar House|h||||||2fp|294|o
+City Centre Hostel|ah|||Давидова 9|||2ha|29p|o
+Consul|h|3|||||2gr|2c7|o
+Crystal light|h|||Димитрија Туцовића 186|||2g0|1x1|o
+Happy Hostel|ah||||||2ha|29d|o
+Hollywood|h|3|||||32b|1lr|o
+Ideo Lux|h||||||2of|244|o
+Imper I.M.D. prenoćište|mo||||||2hs|2bn|o
+King Bo|h|||Обилићев венац 18|||2fy|294|o
+Laguna Green|mh|||Цвијићева 18b|||2hz|2cn|o
+MM Travel Hotel|h|||Матејевачки пут 114|18000||2lq|2ls|o
+Majesty|ah|||Цвијићева 27|18000||2i0|2cr|o
+Markov Konak|mh||||||263|w8|o
+My Place|h|4|||||2ic|2bt|o
+New City|h||||||2h2|2ar|o
+Niš City View|h||||||2cv|29c|o
+OnlyOne appartment|ah||||||2hn|2bo|o
+Ozren|h||||||299|35n|o
+Partizan|h|||Трг републике 11|||299|35w|o
+Sole|h||||||2ho|2bs|o
+TAMI Residence|h||||||2d8|27s|o
+Terme|h||||||29h|344|o
+Čair|h||||||2fv|2dd|o
+Александар|h||||||2dt|286|o
+Алоха|h|||Матејевачки пут 104|||2l5|2lp|o
+Амбасадор|h|5||Трг краља Милана 4|18000||2h7|2ae|o
+Бранков конак собе|mo||||||2ec|2k0|o
+Дукат|ah||||||2ga|2c6|o
+Заплањнско огњиште|mh||||||197|3xk|o
+Зеленгора|h|||Трг републике 17|||295|34w|o
+Космополит|ah|||Анастаса Јовановића 15|||2e1|20x|o
+Наис|mo|||Заселак Наис 1|||2yo|1m2|o
+Ниш|ah||||||2hr|298|o
+Нишки цвет|h|3|||||2i0|2b0|o
+Преноћиште Етно конак Ташана|h||||||2gs|2ah|o
+Радон|h||||18205||29n|354|o
+Freya SPA & Apartments|ap||8|Мокрањчева 37|18000||2ds|2d7|mo
+Apartmani Sofija|ap||||||2fv|2ai|mo
+Apel Apartments|ap|||Игманска 4|18109||2e2|2ey|mo
+Appartement touristique (nom non renseigné)|ap||||||2fi|292|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2gd|296|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||29b|36m|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||29d|35x|mo
+Calipso Rent Room|ap||||||2fu|2a8|mo
+Hôtel (nom non renseigné)|h|||Топлички партизански одред 183v|||2ev|1ik|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2tf|1v1|mo
+Penthouse Accommodation - Nis|ap||||||2h0|2a0|mo
+Princ|ap|||Ивана Милутиновића 28|18000||2h9|25c|mo
+Prvomajska 41|ap||||||2h9|2ce|mo
+Top rooms|ap||||||2gz|2a0|mo

@@ -1,0 +1,8 @@
+@rs_sjenica|43.1|19.6|rs|Sjenica
+Amko|mo|||Иса-бега Исхаковића|36310||1c8|358|o
+Berlin|h|||Иса-бега Исхаковића 56|||1c1|365|o
+Borovi|h|||Борићи 19|||1bx|39t|o
+Хотел Лане|h|3|||||1by|32d|o
+Appartement touristique (nom non renseigné)|ap|||Братства јединства 83|||10b|wv|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1c6|340|mo
+Etno selo Molitva|ap||||||1yr|2ve|mo

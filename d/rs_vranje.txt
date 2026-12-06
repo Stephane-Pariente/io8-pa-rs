@@ -1,0 +1,17 @@
+@rs_vranje|42.2|21.6|rs|Vranje
+Royal Putnik|h||45|Булевар патријарха Павла 2g|||2nt|2bx|o
+Bici Resort|mh||||||1e1|10u|o
+Hotel Vranje|h||||||2qr|2ai|o
+Ibro Raj|h||||||1bs|zq|o
+Milenium|mh||||||16e|zg|o
+Pržar, hotel|h||||||2ul|2am|o
+Turist|h|||Светосавска 15|||3wz|3jj|o
+V-Hotel|mo||||||15g|xu|o
+Врање|mo||||||2kc|2f9|o
+Железничар|h|||Краља Петра 1. Ослободиоца 2|||2o9|35o|o
+Филип II|h|||Патријарха Павла 1|||18z|3r3|o
+Apartman Vranje|ap|||Bore Stankovića 22|||2pv|2ch|mo
+Appartement touristique (nom non renseigné)|ap||||||2mr|2eh|mo
+B&B Rose|ap|||Краља Стефана Првовенчаног 73|17500||2pl|2b6|mo
+Hôtel (nom non renseigné)|h|||Партизански пут|||2o8|34v|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2oq|2b4|mo

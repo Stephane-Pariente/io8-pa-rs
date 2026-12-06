@@ -1,0 +1,13 @@
+@rs_banjakoviljacha|44.3|19.0|rs|Бања Ковиљача
+Hotel Sun Loznica|h|||Кнеза Милоша 15|||1tv|1qs|o
+Planinski konak Milica|mh|||Заселак Жеравијски 3|||1e9|22h|o
+Podrinje|h|4||28. славонске дивизије 18|||1nb|16s|o
+Stobex|h||||||20b|1tw|o
+Београд|h|||Народног фронта 48|15316||1nb|16k|o
+Гучево|h|||28. славонске дивизије 1|15316||1mu|189|o
+Ројал Спа|h|||Народног фронта 42a|||1nl|16n|o
+Собе-апартмани Кондић|ah|||Вуков пут 40|||1jb|222|o
+Apartmani Centar Loznica|ap|||Немањина 4b|||1sg|1qh|mo
+Appartement touristique (nom non renseigné)|ap||||||1i1|1nz|mo
+Hôtel (nom non renseigné)|h||||||1nb|16k|mo
+Jojić Peđa i Nevena|ap||||||1h8|1np|mo

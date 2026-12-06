@@ -1,0 +1,10 @@
+@rs_kraljevo|43.6|20.5|rs|Краљево
+Турист|h||72||||yg|1g2|o
+Belvedere|h|||Хајдук Вељкова 85|36000||yr|1h5|o
+Crystal|h|||Ибарска 44|||xs|1i8|o
+Kiss 2006|h|||Чеде Васовића 20a|||106|18i|o
+Konac|ah||||||10i|1h4|o
+Royal|h|||Карађорђева 107|36000||yw|1c6|o
+Хотел Ботика|h|||Моше Пијаде 1a|||ze|1hw|o
+Maison d'hôtes (nom non renseigné)|mh||||||yp|1h7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||xt|1ht|mo

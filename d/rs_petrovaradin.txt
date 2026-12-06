@@ -1,0 +1,8 @@
+@rs_petrovaradin|45.1|19.7|rs|Petrovaradin
+ARS apartment|mh||||||16z|1cd|o
+Varad INN|ah|||Штросмајерова 16|||16t|18y|o
+Вила „Еванђелина”|ah|||Бранислава Букурова 2|21208||y4|17a|o
+Леополд I|h|5||Тврђава 8|||168|18w|o
+Мачак|mh||||||13r|1ee|o
+Свети Георгије|h|||Марина Држића|||14m|1el|o
+Tvrdjava Rooms|ap|||Pavla Jurisica Sturma 25|210||16e|1bm|mo

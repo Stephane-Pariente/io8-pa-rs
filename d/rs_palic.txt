@@ -1,0 +1,16 @@
+@rs_palic|45.9|19.6|rs|Palić
+Guest House Kristina|h||4|Барска 1d|24413||1if|1c2|o
+Hotel Palic Resort|h||||||1jn|16y|o
+Majkin salaš|h||||||1n5|1fp|o
+Majkin salaš|h||||||1mu|1ev|o
+Palićka Kruna|h||||||1fs|19o|o
+Villa Elizabet|h||||||1j6|16h|o
+Villa Larus|ah||||||1jo|19p|o
+Villa Lujza|h||||||1j4|16z|o
+Vinski Dvor|h||||||1mo|1ks|o
+Језеро|h|||Парк хероја 11|||1jb|188|o
+Президент|h|||Олге Пенавин 2|||1j7|199|o
+Hôtel (nom non renseigné)|h||||||1in|1bt|mo
+Hôtel (nom non renseigné)|h||||||1j7|19a|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jz|18x|mo
+Vila Vivien Apartmani|ap|||Барска 12|24413||1i7|1bx|mo

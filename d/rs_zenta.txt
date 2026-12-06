@@ -1,0 +1,7 @@
+@rs_zenta|45.6|19.9|rs|Zenta
+Green Cactus Rooms Apartment|ah||2|Дожа Ђерђа 5a|24400||2i9|1ez|o
+Хотел Парк|h||||||1im|1sn|o
+Хотел Чока|h||||||2m2|1us|o
+Pink Flamingo Nest Apartment|ap||2|Кеј др Зорана Ђинђића 15|24400||2i1|1j4|mo
+Black Diamond Lux Apartment|ap||1|Кеј Тисин цвет 7|24400||2jd|1ih|mo
+Red&Black Apartment|ap||1|Главна 4|24400||2k2|1g9|mo

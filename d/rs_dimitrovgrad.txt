@@ -1,0 +1,12 @@
+@rs_dimitrovgrad|42.8|22.5|rs|Димитровград
+Amfora|h|||Балканска 82|||1n9|22x|o
+Eco house villa Maria|mh|||Чиниглавци 7|||1wx|1lu|o
+Etno kuća Žarkov|mh|||Славиња 1|||2nz|2ob|o
+Happy|h||||||1mz|250|o
+Hotel Sax Balkan|h|||Балканска 18|||1nt|24q|o
+Klub Prijatelja|mh|||Славиња 6|||2nu|2of|o
+Mir|h|||Звоначка бања 26|||10y|sx|o
+Planinarski dom „Senokos”|mh||||||2nq|3ad|o
+Saray|mh|||Христе Ботева 35|||1n3|263|o
+Maison d'hôtes (nom non renseigné)|mh||||||1zl|1p4|mo
+Преноћиште Белеш|ap|||Васила Левског 5|||1mu|1xe|mo

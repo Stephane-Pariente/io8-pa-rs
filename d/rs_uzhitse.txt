@@ -1,0 +1,37 @@
+@rs_uzhitse|43.7|19.6|rs|Ужице
+Užički konak|h||9|Немањина 3|||17u|1wh|o
+Adda 031|ah||||||14s|1ze|o
+Aria|h||||||16o|1ux|o
+Bazeni|mh||||||111|1yv|o
+Belino sokače|mh||||||154|23v|o
+Domaćinstvo Drčelić|mh||||||1bz|267|o
+Eco Hostel Republik|ah||||||17y|1x7|o
+Knežević|mh|||Златиборска 26|||xt|1lm|o
+Konačište Zlatiborski Put, Correct location|mh||||||16l|1uc|o
+Kućica u šumi|mh||||||181|1y8|o
+Mv|ah||||||16v|1u8|o
+Siesta|h|4||Бањичка 24|||14v|1z7|o
+Staparski Sorrento|mo||||||15n|z9|o
+Златибор|h|1||Димитрија Туцовића 149|31102||17a|1uj|o
+Златиборска ноћ|h|3||Стари пут 111|||wt|1kl|o
+Хотел Палас|h|||Трг Светог Саве 46|31102||17e|1vj|o
+Apartman Panorama|ap||||||17e|1uy|mo
+Apartman Panorama 2|ap||||||17d|1ux|mo
+Apartman Trg Partizana|ap||||||17e|1uz|mo
+Apartman Viktorija|ap||||||18u|1yj|mo
+Apartment Bombonjera|ap||||||17n|1wg|mo
+Apartment City Square|ap||||||170|1ur|mo
+Appartement touristique (nom non renseigné)|ap||||||170|1ub|mo
+Exclusive|ap||||||16x|1u7|mo
+House Prljevic|ap||||||178|1uv|mo
+Hôtel (nom non renseigné)|h||||||1bq|1wc|mo
+Konačište „Grad” Užice|ap||||||17f|1vp|mo
+Kristina & Kriss|ap||||||16k|1wk|mo
+Palace Megdan|ap||||||175|1v2|mo
+Panorama 3|ap||||||17e|1u7|mo
+Sobe|ap||||||17l|1vs|mo
+Studio Trg|ap||||||17m|1uw|mo
+Tufna|ap||||||16x|1u6|mo
+Апартман 31|ap||||||16e|1zl|mo
+Апартман 55|ap||||||175|1v9|mo
+Апартмани Ива|ap||||||16f|1w6|mo

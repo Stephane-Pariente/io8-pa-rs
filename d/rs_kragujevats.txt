@@ -1,0 +1,17 @@
+@rs_kragujevats|43.7|20.7|rs|Крагујевац
+President|h||||||2g2|1nv|o
+Resetovac|mh||||||35v|2bh|o
+Rooms Nana|ah||||||2hw|1l9|o
+Stari hrast|mo|||8. октобар 1d|||45d|37t|o
+Viva|h|||Војводе Мишића 1v|||2ft|1mj|o
+Zelena dolina|h||||||239|1um|o
+Гарни хотел Ема|h|||Јанка Веселиновића 91|34000||2gm|1mz|o
+Женева|h|||Луја Пастера 19a|||2g9|1n2|o
+Женева Лукс|h|4||Слободе 3|||2ik|1p5|o
+Индустријал|h|||Првослава Раковића 6|34000||2cd|1n5|o
+Капија Шумадије|mo|||Војводе Степе 3a|||3h2|36c|o
+Хотел Шумарице|h|||Десанкин Венац bb|||2h6|1d5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2cu|1lc|mo
+Ljubisav|ap||||||148|2la|mo
+Ranč Radivojević|ap||||||25x|1yi|mo
+Woodland Resort|ap||||||2ke|1cd|mo

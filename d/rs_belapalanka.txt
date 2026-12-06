@@ -1,0 +1,10 @@
+@rs_belapalanka|43.0|22.0|rs|Bela Palanka
+Hotel Festina|mo||10||||1od|2ev|o
+Garni Hotel Mala Moskva|h|||Крсте Тошића 8|18310||1od|2e7|o
+Planinarski dom (bivša škola)|mh||||||2a5|1py|o
+Stari Fijaker|mh|||Насеље код бензинске пумпе 25a|||1r0|287|o
+Етно Душник|mh||||||1bw|xk|o
+Етно кућа Вуксановић|mh||||||23f|1wq|o
+Етно село Стража|mh||||||1t5|390|o
+Maison d'hôtes (nom non renseigné)|mh||||||1r0|28a|mo
+Брвнара Рива|ch||||||231|1w9|mo

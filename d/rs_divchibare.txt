@@ -1,0 +1,47 @@
+@rs_divchibare|43.9|19.8|rs|Дивчибаре
+Црни врх|h||111|Љути крш 1|||1nm|1ih|o
+Angelina|h||||||1l4|1fb|o
+Divski|h|||Гођевачка 8|||1n2|1hm|o
+Mesko Vajat|mh||||||1n7|1h6|o
+Planinsko srce|h|||Ваљевска 73|||1l6|1h3|o
+Royal Mountain|h|||Ваљевска 66|||1kk|1hc|o
+Вила Голубац|mh||||||1n6|1fo|o
+Вила Марина|ah|||Панчевачка 17|||1kh|1hw|o
+Дивчибаре|h|||Ваљевска 75|||1lk|1h6|o
+Дивчибарски Вајати|h||||||1jg|1ep|o
+Дипломат клуб|h||||||1ni|1hg|o
+Маглиан|h||||||1n0|1gs|o
+Марков Конак|ah|||Панчевачка 19|||1kj|1hw|o
+Маљен|h|||Кнеза Милоша 6|||1ks|1gc|o
+Панчевачко дечије одмаралиште|h||||||1kf|1hc|o
+Пепа|h|||Ваљевска 58|||1k1|1h5|o
+Хеба|h||||||1jt|1f8|o
+одмаралиште Змај|ah|||Змајева 8|||1jr|1ft|o
+одмаралиште ИМТ|ah||||||1k2|1hu|o
+одмаралиште Младост|ah|||Ваљевска 81|||1m7|1hf|o
+одмаралиште Стеван Филиповић|ah|||Стевана Филиповића 8|||1n9|1ew|o
+Ana|ap||||||1ll|1k2|mo
+Appartement touristique (nom non renseigné)|ap||||||1m6|1kn|mo
+Appartement touristique (nom non renseigné)|ap||||||1n2|1hi|mo
+Appartement touristique (nom non renseigné)|ap||||||1ng|1hn|mo
+Bela NS|ap||||||1ne|1hk|mo
+Borova iglica|ap||||||1ol|1i3|mo
+Divila|ap||||||1ok|1i7|mo
+Divčigora C14|ap||||||1lz|1k3|mo
+Felis Star|ap||||||1m1|1kk|mo
+Katun|ap||||||1mk|1d5|mo
+Maša|ap||||||1lk|1k2|mo
+Simona|ap||||||1lm|1k2|mo
+Sofija|ap||||||1lm|1k2|mo
+Vila Jelena|ap||||||1nd|1gp|mo
+Vila Plamenac|ap||||||1n0|1jk|mo
+Vila Premijer|ap||||||1n8|1hr|mo
+Vila Vila|ap||||||1k9|1hk|mo
+Winter Magic|ap||||||1m0|1k4|mo
+Викендица Ташић|ch||||||1no|1h2|mo
+Вила Драга|ap||||||1m2|1k5|mo
+Вила Савина|ap||||||1kv|1io|mo
+Домаћинство Обрадовић|ap||||||1qv|11t|mo
+Леона апартмани|ap||||||1m3|1kk|mo
+Пахуљица|ap||||||1m1|1k4|mo
+Трио|ap||||||1o5|1hi|mo

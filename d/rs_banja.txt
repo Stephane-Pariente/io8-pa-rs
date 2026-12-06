@@ -1,0 +1,8 @@
+@rs_banja|43.2|19.4|rs|Бања
+Hotel Soko|h|||Јабучка 2|31306||13f|wq|o
+Pribojska Banja|mh||||||2n4|18x|o
+RHC Banja|h||||||2ot|18j|o
+Smeštaj Nestorović|mo||||31337||2pa|17x|o
+Смештај Караџић – Вила Вук|mh|||Бањска 3. 41|||2pa|173|o
+Туристичко насеље „Бошко Буха”|h||||||155|wb|o
+Hôtel (nom non renseigné)|h|||Брежјанска 10|||153|wa|mo

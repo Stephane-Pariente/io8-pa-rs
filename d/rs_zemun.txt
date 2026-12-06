@@ -1,0 +1,21 @@
+@rs_zemun|44.7|20.3|rs|Земун
+1910|ah||5|Лагумска 5|11080||14i|v0|o
+Contact|h|||Џона Кенедија 10L|11080||11a|w0|o
+Flaneur|h|||Његошева 16|||14x|uy|o
+Garni Hotel Side One Design|h|||Морнарска 10|11080||142|w7|o
+Kavala|ah|||Караматина 25|||14t|v8|o
+Ožegović|mh||||||146|vj|o
+Putnik Inn|h|||Палмира Тољатија 9|||105|v9|o
+River|ah||||||14l|uw|o
+Ruler|ah|||Светосавска 29|||14e|u0|o
+Skala|h|||Бежанијска 3|||14b|ug|o
+Theater|h||||||12o|w2|o
+Vila Apolo|h||||||11o|tr|o
+Villa Akacija|h|||Трг Бранка Радичевића 2|||14q|ub|o
+ЛоРа Хотел|h||||||124|vm|o
+Наутички клуб ММ|ah||||||12g|x7|o
+Auberge de jeunesse (nom non renseigné)|ah||||||12w|su|mo
+Bane New|ap||||||123|tq|mo
+Gardoš|ap|||Синђелићева 49|||15h|uh|mo
+Villa Marica|ap||||||14d|ue|mo
+Villa Tower|ap|||Висока 38a|||15a|um|mo

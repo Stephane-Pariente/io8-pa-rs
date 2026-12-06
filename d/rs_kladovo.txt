@@ -1,0 +1,17 @@
+@rs_kladovo|44.5|22.2|rs|Кладово
+Apartmani Šipi|mh||||||tg|34s|o
+Apartment Vulsa|mh|||Рибарска 17|||t9|34v|o
+Appartement Nana|mh||||||1f7|1mo|o
+Karatas Sports Camp|ah||||||16w|2m8|o
+Mladenović|mh|||Ивана Косанчића 8|||un|36a|o
+Pleasure Point Bar|h|||Дунавски кеј 1|19320||v9|37m|o
+Vila Žikica|mh||||||14j|2mv|o
+Ђердап|h|||Дунавска 5|19320||vb|36y|o
+Adams's Apartment 3|ap||2|Дунавска 8|19320||v6|36t|mo
+Apartman Mima|ap||||||zw|2ve|mo
+Apartmani Genčić|ap|||Краља Александра 40|||um|35m|mo
+Apartment Lili|ap||||||v4|37b|mo
+Apartments Filipovic|ap||||||v6|35c|mo
+Kaza apartment|ap|||Банатска 17|||th|395|mo
+Nana Apartment|ap||||||1f4|1m2|mo
+Vila Novakovic|ap||||||15w|va|mo

@@ -1,0 +1,82 @@
+@rs_novisad|45.0|19.6|rs|Novi Sad
+Нови Сад|h|4|109|Булевар Јаше Томића 1|||216|1ro|o
+Александар|h|4|33|Булевар цара Лазара 79|21000||1ut|1rl|o
+Бела Лађа II|mh||15|Златне греде 15|||1zw|1wq|o
+Stojić|mh||5|Партизанска 47|||22s|1t0|o
+021|ah||||||1yv|1ua|o
+11tica DM|h|||Матице српске 11а|||20g|1wj|o
+Amaro|mh|||Хероја Пинкија 8|||1u2|1pr|o
+Apartman Mir Temerin|h||||||35j|293|o
+Arhiv|h|||Илије Огњановића 16|21000||1yv|1wr|o
+Arta|h|||Хероја Пинкија 10|||1u1|1pq|o
+Blue house hostel|ah|||Дунавска 10|||1z9|1x6|o
+Brodsky's Cat Art Hostel|ah|||Ђорђа Рајковића 15|||21b|1x7|o
+Dash|h|4||Вршачка 11|21000||1wh|1ly|o
+Fontana|h||||||1zu|1w7|o
+Frenky|ah|||Јеврејска 13|21000||1y5|1uw|o
+Garni hotel Planeta Inn|h|4||Јеврејска 36|||1y6|1u4|o
+Green World|ah|||Илије Огњановића Абуказема 28|||1yk|1wc|o
+Hostel A&A|ah||||||1vx|1tw|o
+Hotel Panorama Garni|h||||||1xu|1tr|o
+Jet Set|h|||Темерински пут 41|21000||28d|1s3|o
+Passenger Hostel|ah||||||1ws|1tr|o
+Pivarijum plus - apartmani|h||||||34o|28y|o
+Premium Hotel|h|4||Београдски кеј 49|21000||21h|1zt|o
+Sheraton Novi Sad|h|||Полгар Андраша 1|21000||1wy|1o2|o
+Sky|mh|||Гундулићева 19|21000||21h|1wn|o
+Smile|ah||||||1zj|1su|o
+Stari Grad|ah||||||1zj|1v3|o
+Tal Centar|mh||||||1zf|1wp|o
+Tri Šešira Temerin|h|||Народног фронта 189|||376|29y|o
+Šumska 1|mh|||Артиљево 3 1|||1h2|1q3|o
+Бела Лађа|h|||Лукијана Мушицког 49|||20s|1us|o
+Бојана|h|||Омладинских радних акција 48|21000||29y|1ry|o
+Браћа Дринић|h|||Бранка Ћопића 122|21000||1st|1g3|o
+Вигор|h||||||1uo|1o0|o
+Вила Лорд|mh|||Футошка 107|||1x4|1p1|o
+Вила Москва|h||||||1w0|1ec|o
+Војводина|h|3||Трг слободе 2|||1yp|1w4|o
+Гостинска Кућа „Маја”|mh|||Пере Попадића 17|21138||243|1s8|o
+Дуга|h|||Ћирила и Методија 11b|21000||1ty|1o3|o
+Елемент|h|||Партизанска 64a|||22z|1sj|o
+Зенит|h||||||1yy|1wo|o
+Конак|h|||Трг краља Петра I 3|21208||1q9|1u6|o
+Лазин хостел|ah||||||1za|1wc|o
+Милказа|ah|||Темерински пут 99|21000||2bp|1ru|o
+Мотел „Бор”|mo|||Темерински пут 57a|21000||296|1ry|o
+Мотел „Илиџа”|mo|||Лединачки пут 3|21208||1p4|1r7|o
+Мотел „Лупус”|mo|||Бранка Ћопића 62|21000||1t4|1i7|o
+Норцев|h|||Партизански пут bb|||18a|211|o
+Президент|h|||Футошка 109|||1x3|1p0|o
+Пупин|h||||||1yb|1vm|o
+Путник|h|||Илије Огњановића Абуказема 18|||1yt|1wm|o
+Римски|h|||Јована Цвијића 26|||21l|1us|o
+Скенар|mh||||||1ll|1e7|o
+Сова|ah|||Илије Огњановића Абуказема 26|21000||1yl|1we|o
+Соле мио|h||||||2e8|1qe|o
+Стари Кровови|h|3||Новосадски пут 115|21203||1vv|1ec|o
+Сунце|mo|||Иришки пут ББ|||1lg|1vy|o
+Центар|h|4||Успенска 1|21000||1yp|1v7|o
+rent a studio novisad|ap||3|Цара Душана 76|21000||1v0|1qi|mo
+Apartment Luki|ap|||Димитрија Аврамовића 19|||1zj|1te|mo
+Apartments Vladika|ap||||||20i|1vq|mo
+Central Sweet Home I.M.|ap|||Косовска 5|||1zt|1x5|mo
+Centrum|ap|||Католичка порта 4|||1z4|1w9|mo
+Danube Lux|ap|||Максима Горког 48a|||1xt|1y5|mo
+Futoška Centar|ap|||Топлице Милана 16|21000||1yi|1se|mo
+Hôtel (nom non renseigné)|h|||Теодора Павловића 39|||1vo|1pf|mo
+Hôtel (nom non renseigné)|h|||Карађорђева 21|||21m|1ut|mo
+Jevrejska Apartment|ap|||Јеврејска 8|21000||1ye|1uk|mo
+Live & Sleep|ap||||||1zn|1wa|mo
+Macchiato Rooms|ap|||Булевар патријарха Павла 1b|21000||1ui|1pl|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1x7|1u2|mo
+NS Loft 75|ap|||Католичка порта 6|||1z5|1w9|mo
+Podbara Center|ap|||Милована Глишића 5|21000||20g|1x9|mo
+Q-Art Noir|ap|||Павла Папа 24|||1yv|1u7|mo
+Q-Art Residence Center|ap|||Католичка порта 6|||1z6|1w8|mo
+Stan|ap||||||1ui|1es|mo
+Telepska Dolina Grande|ap||||||1u8|1fl|mo
+maresh|ap||||||1zc|1w9|mo
+meebo|ap||||||1zn|1wd|mo
+salaš137|ap||||||2tu|1um|mo
+sinisa|ap|||Војводе Шупљикца 6|21000||200|1uc|mo

@@ -1,0 +1,5 @@
+@rs_sremskamitrovica|44.8|19.4|rs|Sremska Mitrovica
+Svecana sala „Beli andjeo”|mh||10|Милоша Обилића 52|22000||1e4|1ks|o
+B&B Passage|mh|||Краља Петра I 84|22000||1cn|1mg|o
+Plaza La Rooms|h||||22221||1hr|1bq|o
+Santa|h|||Кузминска 9|22000||1ag|1n5|o

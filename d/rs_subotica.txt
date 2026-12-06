@@ -1,0 +1,25 @@
+@rs_subotica|45.9|19.4|rs|Subotica
+Artist Hotel|h|4|30|Ивана Горана Ковачића 7|||1iq|22l|o
+Vila Maya|mh||8|Стипана Копиловића 15|24000||1go|25p|o
+Avior|h|1||Београдски пут 120|||1ez|23q|o
+Forum Garni|h||||||1ju|217|o
+Gloria Lux|h||||||1jt|214|o
+Hotel Galleria|h|||Матије Корвина 17|||1ke|222|o
+Imperium|h|3||Београдски пут 135|||1cp|25a|o
+Night&Day Rooms|mo||||||1g3|22g|o
+Put Svile|ah||||||1i7|242|o
+Royal Crown|h|||Сомборски пут 75|||1h7|1x6|o
+Urban Haven|mh|||Матије Корвина 28|||1kk|223|o
+Вила Мајур|h|||Пут Едварда Кардеља 445|||215|184|o
+Мотел Денис|mo|||Аксентија Мародића 56|||1bh|23t|o
+Мотел Дон Кихот|mo|||Сивачки пут 3|24000||1g8|1w1|o
+Пбг Хотел|h|||Харамбашићева 21|24000||1ic|20t|o
+Хотел Патрија|h|||Ђуре Ђаковића 1a|||1jh|22o|o
+Apartman Borovo|ap||||||1jz|213|mo
+Apartman Lara|ap|||Алеја маршала Тита 10a|||1kr|20d|mo
+Ignim|ap||||||1k5|228|mo
+Linden flower Apartment|ap|||Бошка Вујића 9|||1kp|22r|mo
+MB Apartment 2|ap|||Лајоша Јоа 2|||1i6|21t|mo
+Momir’s Airbnb|ap|||Лоле Рибара 4|||1il|21k|mo
+POP Art|ap||||||1jc|20s|mo
+Prenoćište Best Food|ap|||Васе Стајића 1|||1k9|21v|mo

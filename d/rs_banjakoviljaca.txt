@@ -1,0 +1,5 @@
+@rs_banjakoviljaca|44.4|19.0|rs|Banja Koviljaca
+Drina TIM|mh|||Заобилазни пут 74a|||15i|1ia|o
+Apartman Kralj|ap||1|Маршала Тита|||w9|16m|mo
+Апартмани Ива 1|ap||||||w6|16h|mo
+Апартмани Ива 2|ap||||||w9|16c|mo

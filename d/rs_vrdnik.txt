@@ -1,0 +1,30 @@
+@rs_vrdnik|44.9|19.6|rs|Vrdnik
+Avenia|h||20|Главна 119|||u3|1p6|o
+Fruške residence apart hotel recepcija|h||||||1uv|1eq|o
+Green House Apartments|mh||||||1r1|1gk|o
+Jazačka Bajka|mh||||||1lv|19f|o
+Mövenpick Resort & Spa Fruske Terme|h|||Стаза здравља 39|22408||1v1|1e0|o
+Vrdničak|mh||||||1pq|1ef|o
+Vrdničak 1|mh||||||1qi|1g3|o
+Vrdničak 2|mh||||||1qi|1g4|o
+Zmajevac|h||||||200|1e7|o
+Апартман Бахус|mh|2||Фрушкогорска 3|||1rr|1g3|o
+Апартмани Бата и Цеца|mh||||||1r2|1gp|o
+Апартмани „Вера”|ah||||||1tp|1gt|o
+Борковац|h|||Орловићева|||11a|1ox|o
+Етно хотел Врдничка кула|h|||Стаза здравља 34|||1vh|1e5|o
+Кућерак код Бобе|mh||||||1pq|1hf|o
+Парк|h||||||ua|1p0|o
+Сремска кућа|mh||||||1j6|1o1|o
+Термал|h|||Карађорђева 6|22408||1tb|1he|o
+Хотел Премијер Аква|h|||Мартина Класића 16|||1t3|1gw|o
+Apartmani Park Vrdnik|ap||3|Трг цара Лазара 12|22408||1rl|1g6|mo
+Дренка|ap||1|Карађорђева|22408||1st|1hu|mo
+Apartman Zoja|ap|||Угоре 31|||1vk|1gr|mo
+Chalet (nom non renseigné)|ch||||||1vh|1dv|mo
+Everest apartmani|ap||||||1ry|1gf|mo
+Vila Slap|ap||||||1ru|1g6|mo
+Бисер|ap||||||1sv|1hv|mo
+Брвнара Врдник|ch|||Карађорђева 43|22408||1tp|1h1|mo
+Ранч Платан|ch||||||1td|1fe|mo
+Тера Нова|ap||||||1r8|1g9|mo

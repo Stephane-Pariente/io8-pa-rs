@@ -1,0 +1,5 @@
+@rs_senta|45.8|19.9|rs|Senta
+Hotel Royal|h|||Главни трг 11|24400||10q|1gz|o
+Vila Marija|mh|||Обала Тисе 35|||234|19a|o
+Vila Vasilije|mh||||||1wg|1i7|o
+Maison d'hôtes (nom non renseigné)|mh|||Обала Тисе 37|||231|19c|mo

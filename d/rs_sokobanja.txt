@@ -1,0 +1,33 @@
+@rs_sokobanja|43.4|21.6|rs|Сокобања
+Bosphorus|h|4|90||||zj|ua|o
+Apartmani Sobe sa Kupatilima V. Mišljenivič|mh|||Војводе Мишића 1|||1vo|244|o
+Day off|ah|||Дракчета Миловановића 58|18200||12j|sy|o
+Gallus Inn|ah||||||118|sx|o
+Hotel Sky Panorama|h|||Превалац 9d, Сокобања 9d|18230||1wc|26z|o
+Nataly spa|h||||||1va|23o|o
+Splendid|mh||||||1vs|24n|o
+Sunny|mh||||||1vn|23d|o
+Vila Sunset|h||||||1w9|26h|o
+Vila Vlasta|h|||Превалац 7|18230||1we|26k|o
+Бањица|h|||Милутина Пејовића 40|18230||1v1|26i|o
+Дијамант|mh||||||1vj|234|o
+Здрављак|h|||Миладина Живановића 48|||1wp|23h|o
+Колибри|mh||||||1vm|232|o
+Моравица|h||||18230||1vg|26s|o
+Смештај храм|mh||||||1vj|233|o
+Сунце|h|||Рудничка 2|||1vw|26c|o
+Филип|mh||||||1wg|236|o
+Хотел Босфорус|h||||||zl|ua|o
+Шуматовац|h||||||124|uv|o
+Apartmani Maja Sokobanja|ap||7|27. марта 19a|18230||1vv|230|mo
+Smederevac|ap||6|Ужичка 2|18230||1wv|26k|mo
+Apartman David|ap||||||1y0|24l|mo
+Hôtel (nom non renseigné)|h||||18230||1vs|24l|mo
+Hôtel (nom non renseigné)|h||||||1v9|256|mo
+Maison d'hôtes (nom non renseigné)|mh|||Николе Пашића 46|18230||1v9|255|mo
+Maison d'hôtes (nom non renseigné)|mh|||Радета Живковића 18|||1wf|22n|mo
+Sobe Mira|ap||||||1vx|25e|mo
+Sunset Beach House|ap||||||1ui|vn|mo
+Апартмани Морава|ap||||||yr|u1|mo
+Галена|ap||||||1vh|22t|mo
+Петровић|ap||||||1v9|22v|mo

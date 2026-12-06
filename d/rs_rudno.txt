@@ -1,0 +1,6 @@
+@rs_rudno|43.3|20.3|rs|Rudno
+Konak Studenica|h||||||1gb|1s9|o
+Pansion Nebo|mo||||||uj|15p|o
+Вила Милена|mh||||||vw|1ff|o
+Вила Селена|mh||||||w2|1ej|o
+Домаћинство Шеклер|mh||||||wc|1fu|o

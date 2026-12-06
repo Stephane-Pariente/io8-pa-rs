@@ -1,0 +1,307 @@
+@rs_beograd|44.5|20.1|rs|Београд
+Хилтон Београд|h|5|242|Краља Милана 35|||2ck|2tp|o
+Radisson Collection Hotel, Old Mill Belgrade|h|4|236|Булевар војводе Мишића 15|11000||2ak|2oj|o
+Zijin Hotel Belgrade|h||170|Булевар Михајла Пупина 10k|11070||2hy|2fw|o
+Мона Плаза|h|4|170|Цара Уроша 62|||2it|2s8|o
+Mama Shelter Belgrade|h|4|125||||2gx|2qc|o
+Garni Hotel Centar No. 1|h|4|68|Коларчева 1|||2fn|2s9|o
+Petra Hotel Belgrade|h||67|Краља Петра 19|||2gn|2q9|o
+Central Point Hotel|h|4|57|Таковска 37|||2f1|2v8|o
+Belgrade Art Hotel|h||55|Кнеза Михаила 27|||2fz|2re|o
+Nobel West|h||53|Тошин бунар 168|||2j3|2as|o
+Марк|h||53|Ресавска 29|||2dc|2th|o
+Хотел Индиго|h||46|Чика Љубина 9|11000||2g1|2rn|o
+Abba|h|4|44|Крушевачка 38|||27x|2yh|o
+Garni Prime Hotel|h|4|40|Радослава Грујића 13|||2b5|2xe|o
+Тара|mo||34|Двадесетседмог марта 151b|11211||2yu|2sn|o
+City Savoy|h|4|31|Цетињска 3|||2fs|2tk|o
+Maison Royale Hotel|h||25|Кнеза Михаила 52|||2gs|2qe|o
+Орашац гарни|h||21|Краљице Катарине 53|||240|2gh|o
+Villa Mystique|ah||12|Вајара Ђоке Јовановића 16|||271|2o9|o
+Хотел Опера|h|3|12|Браће Југовића 16|||2ft|2sl|o
+Hotel Jardin|h||10||||2dp|2u1|o
+Конак Дедиње|h||8|Владимира Гаћиновића 2|||24g|2rl|o
+Смоквица B&B Дорћол|mh||6|Господар Јованова 45a|||2h6|2sc|o
+011|ah||||||29n|2lh|o
+1000 ружа|h|||Генерал Жданова 1. прилаз 4|||1nu|33y|o
+360|ah|||Кнеза Михаила 21|||2fx|2ri|o
+Admiral|h||||||2eq|2gu|o
+Air Mi|h||||||2av|1o8|o
+Air Star Hotel|h|||Мире Траиловић 4a|||2cf|1qj|o
+Airport Garni Hotel|h|||Тополска 1|||2ah|1n8|o
+Allegra|h||||||2b0|2x4|o
+Amarilis 717|h||||||2a0|2m9|o
+Apartment Domacica|ah||||||1tt|2yw|o
+Apartments Fly|mh|||Бранкова 18|||2fi|2qp|o
+Apartments Singidunum 4 Lux|ah||||||1re|22a|o
+Argo|h||||||2d6|2ta|o
+Authentic Belgrade Centre|ah||||||2fk|2s7|o
+B Hotels|h|||Египатска 24|11073||2el|27w|o
+BGD Downtown Hostel|ah|||Високог Стевана 2|||2il|2qw|o
+BW Terra Exclusive|h||||||2dq|2pf|o
+Bagrina|h|||Херцеговачка 52|||2lh|26k|o
+Bahus Inn|h|3|||||2j9|2hn|o
+Bali Colosseum|h|||Угриновачки пут 22. део 31|||2qw|1xy|o
+Bali Paradizo|h||||||2qq|20c|o
+Balkan Soul|ah|||Косанчићев венац 11a|||2fr|2pq|o
+Bed & Breakfast Belgrade|mh|||Капетан Мишина 16|11000||2h8|2sc|o
+Belgrade Boutique House|h||||||22a|2r5|o
+Belgrade Bright Green|mh|||Плитвичка 33|||1y9|2vd|o
+Belgrade Center Lux|h||||||2bb|2zp|o
+Belgrade Center Luxury Apartments|h||||||2fe|2ro|o
+Belgrade City Hotel|h|||Савски трг 7|||2dp|2rb|o
+Belgrade Inn|h|||Француска 11|||2gc|2sr|o
+Belgrade Rugby League|ah||||||2fu|2rx|o
+Bella Mare|h||||||2oo|21p|o
+Bicycle|ah||||||2ia|2r2|o
+Black Gallo Residences|h||||||2gc|2qm|o
+Black Sheep|ah||||||2c0|2tg|o
+Boatel Charlie|mh||||||2hk|2k5|o
+Bohemian Garni|h|||Скадарска 40c|||2gf|2ti|o
+Bongo|h||||||2eh|2s9|o
+Booking Rooms|h|3|||||2gt|2qo|o
+Boutique Hotel Museum|h|||Чика Љубина 3-5|||2fx|2rt|o
+Cabbage|ah|||Чарлија Чаплина 37|||2fp|2y2|o
+Calisi|h|||Карађорђева 35|||2fr|2pg|o
+China Town|h|||Војвођанска 390b|||2aq|1o3|o
+City Break Hostel 5th Floor|ah|||Београдска 41/12|11000||2d0|2us|o
+City Joy|h||||||2du|2vs|o
+Constantine the Great|h|||Двадесет седмог марта 12|11000||2eq|2vh|o
+Courtyard by Marriott Belgrade City Center|h|4||Васе Чарапића 2-4|||2g3|2s2|o
+Cricket 2|ah|||Капетан Мишина 28|||2hl|2sq|o
+Crystal|h||||||2a2|2u2|o
+D10|h|||Дунавска 10|||2pn|2b3|o
+Downtown hostel|ah||||||2e0|2r2|o
+Eden Luxury Suites Terazije|h|||Теразије 13|11000||2f9|2sa|o
+El Diablo|ah||||||2go|2tl|o
+Eleanor|h|||Зрењанински пут 98|11060||2sk|2x4|o
+Eleven Hostel|ah||||||2e7|2r8|o
+Envoy Hotel|h|4||Чика Љубина 13|||2g4|2rl|o
+Euro Garni Hotel|h|||Ратарски пут 37b|||2q4|230|o
+Fair Hostel|ah||||||2a5|2ml|o
+Fair and Square|ah|||Светог Николе 68|||2cy|307|o
+Feel Belgrade Apartments|h||||||2e7|2ro|o
+Ferrit|mh||||||28v|2to|o
+Fine|ah||||||2f7|2ss|o
+Garden 40|mh|||Ломина 40|||2e9|2rm|o
+Garni Hotel DUM|h|||Чеде Мијатовића 8|||2aw|31q|o
+Garni Hotel Passpartù Home|h|4||Кнегиње Љубице 20|||2gv|2sj|o
+Garni vizura sport|h|4||Цара Душана 105|||2pq|29u|o
+Good People|ah|||Книћанинова 12|||2hv|2ss|o
+Green Garden|ah|||Симе Лукина Лазића 14|||27f|2sf|o
+Green House|ah||||||2hj|2kg|o
+Guest House N|mh|||Угриновачки пут 56|||2pu|21g|o
+Guesthouse Dedinje|h||||||206|2py|o
+H41 Luxury Suites|h|4||Љубомира Стојановића 41a|||2f0|2xr|o
+Happy Star Club Hotel|h||||||21x|333|o
+Haron Sport Pansion|mh|||Прилепска 4|||28q|2tc|o
+Hedonist Lounge|ah|||Југ Богданова 8|||2fa|2qv|o
+Heritage|h|||Мије Ковачевића 7a|||2f2|302|o
+Hostel Inn Downtown|ah|||Коче Поповића 6|||2ev|2qi|o
+Hostel no. 9|ah|||Коче Поповића 9|||2ey|2qi|o
+Hostelche|ah|||Краља Петра 8|||2ga|2pz|o
+Hotel Hollywoodland|h|||Данице Којић 15|11077||2bp|1vj|o
+Hotel Lumiere|h|||Теразије 4|||2fd|2rz|o
+Hotel Prestige|h|||Булевар војводе Мишића 24a|||26y|2ku|o
+Hotel Rex|h|||Сарајевска 37|||2c7|2qm|o
+Hotel Skadarlija NB|h|||Зетска 7|||2g4|2ta|o
+Hotel Villa Family|h||||||1r1|2gv|o
+Hotel Villa Sarto|h|||Смедеревски пут 25b|||23h|3im|o
+Hotel Xenon|h|4||Војислава Илића 67|11000||29e|324|o
+Hyatt Regency Belgrade|h|5||Милентија Поповића 5|11070||2ez|2kx|o
+IN Hotel|h|||Булевар Арсенија Чарнојевића 56|||2el|2hy|o
+Iris|ah||||||2g3|2t9|o
+Iva Center Apartment|h||||||2fy|2rg|o
+Joy 5 Hotel & Spa|h||||||2hi|2kt|o
+Jump Inn Hotel|h|||Коче Поповића 2a|||2er|2qa|o
+Kalina Rooms|mh||||||29u|2qy|o
+Konak|ah|||Николе Груловића 104|||21u|3ch|o
+Konak Stella|h|||Хаџи-Мелентијева 73|||29s|2wb|o
+Le Petit Piaf|h|4|||||2g8|2t9|o
+Leposava Airbnb|mo||||||2du|2rt|o
+Lola Hotel|h|||Булевар краља Александра 84|||2cu|2vz|o
+Luxury Private Apartment Skadarlija|h||||||2g1|2t2|o
+Luxury Rooms Velika Skadarlija|h|||Скадарска 40|11000||2gd|2te|o
+M|ah||||||2e0|2rl|o
+M House|h||||||2hq|2su|o
+Maksimum|h|||Паунова 11|||205|2wn|o
+Marquise|h||||||2d7|2tl|o
+Marshal|h||||||2fe|2rj|o
+Mercure Belgrade Excelsior|h|||Кнеза Милоша 5|||2e2|2tl|o
+Metropol Palace|h|5||Булевар краља Александра 69|11120||2d8|2vu|o
+Miavik|ah||||||2d8|2qp|o
+Move In Apartments|h||||||2cf|2qj|o
+Moxy Belgrade|h|||Његошева 2|11000||2cs|2to|o
+Moxy Belgrade Skadarlija|h|||Булевар деспота Стефана 24|||2fw|2ta|o
+Mr. President|h||||||2ec|2qo|o
+New Belgrade Premium Hotel|h|||Тошин бунар 222|||2gu|2a3|o
+New Generation|ah||||||2ha|2ra|o
+Nobel|h|4||Вишеградска 23|11000||2bk|2qt|o
+Nobel Design|h||||||2eh|2s1|o
+Nobel Palace|h|||Рузвелтова 21|||2dc|2xn|o
+Nomad|ah|||Скадарска 15|||2g6|2t2|o
+Nota|h|||Грчића Миленка 8a|||29y|306|o
+Nova City Hotel|h|||Хусинских рудара 9|||2fb|38c|o
+Oasis|ah|||Мајке Кујунџић 39|11000||28s|34t|o
+Olivia Rooms|h|||Рузвелтова 45|||2dw|2yi|o
+Omia|h|||Хајдук Вељков венац 6|||2d6|2rb|o
+Palace|h||||||2fw|2qc|o
+Pavilion|h||||||2h2|2t3|o
+Plaza Hostel Belgrade|ah|||Добропољска 48|||294|2sv|o
+President|h||||||372|2st|o
+Prezident Palace Hotel|h|5||Венизелосова 54|||2gr|2vg|o
+Prince Hall Palace|h|||Кнеза Михаила 25|11000||2fy|2rf|o
+Public House Hotel|h|||Кнеза Милоша 14|||2dm|2st|o
+Queen’s Astoria Design Hotel|h|||Милована Миловановића 1|||2dx|2rb|o
+Radisson RED Belgrade|h|||Таковска 49|||2fq|2wd|o
+Red Clay Spa Apartments|mh|||Валтерова 2|11060||29c|37x|o
+Riverside Rooms|mh||||||2al|2l4|o
+Royal Inn|h|||Краља Петра 56|11000||2h7|2r8|o
+Saga Paradiso|mh|||Марије Мирчетић 8|||1xj|2wd|o
+Saint Ten Hotel|h|||Светог Саве 10|11000||2bq|2ty|o
+San Art|ah||||||2hj|2kd|o
+Savamala bed&breakfast|h|||Краљевића Марка 6|||2f2|2q7|o
+Sky Hotel|h|||Ломина 28|||2ef|2rg|o
+Spirit|ah||||||2iw|2rr|o
+Square Nine|h|||Студентски трг 9|||2gq|2qy|o
+Srbija Garden|h|4|||||2fe|2qr|o
+Stadium Apartments|ah||||||250|2zj|o
+Stella Di Notte|ah|||Дечанска 11|11000||2fc|2sv|o
+Sun|ah||||||2aw|2w9|o
+Sve Na Drvce|mh|||Сутјеска улица 8. 34b|11210||2px|2wr|o
+Taurus Apartments|ah||||||1su|23u|o
+Tesla Hotel|h|||Шуматовачка 42|11000||2a1|2vg|o
+The Babe Hotel|h|||Васе Пелагића 12a|||29g|2mw|o
+Time|ah||||||2ge|2qi|o
+Townhouse27|h|||Маршала Бирјузова 56|||2fw|2q8|o
+Urban Lodge Belgrade|h|||Господар Јованова 34а|11000||2h3|2sb|o
+Veklich House|mh|||Славка Ћурувије 10|11000||20p|2qk|o
+Victory Dedinje|h||||||24k|2rs|o
+Vila Senjak|mh||||||29x|2o2|o
+Villa Bell Hill|h|||Теодора Драјзера 13|||261|2pj|o
+Villa Forever|h|||Маршала Бирјузова 44|||2fs|2qk|o
+Villa K Apartments|mh||||||22i|2ws|o
+Villa Panorama|ah||||||1vj|2jq|o
+Villa Rocco|mh|||Бахтијара Вагабзаде 57|||1yz|2td|o
+Villa Skadarlija|h||||||2g2|2tf|o
+Vinarija Škrbić|mh||||||2y3|2vq|o
+Wake Up|ah|||Краљевића Марка 7|11000||2f3|2q3|o
+West Hostel BG|ah|||Доситеја Обрадовића 9|||2kl|1q7|o
+Zepter Hotel|h||||||2f9|2s2|o
+Zlatnik|h||||||2pa|29p|o
+Šumadija|h|4||Шумадијски трг 8|11000||26b|2ft|o
+Јахтинг клуб „Кеј”|ah||||||2hj|2l4|o
+Једро|ah|||Тошин бунар 148|||2js|2ay|o
+Авалска Трпеза|h|||Кружни пут Раковица 215|||1pk|3eg|o
+Адреса|h|||Булевар Михајла Пупина 10z|11070||2hv|2gz|o
+Амстердам|h|||Југ Богданова 10|||2fa|2qs|o
+Апартмани Вождовац|mh||||||24d|2w0|o
+Арка Барка|ah||||||2hk|2jz|o
+Атлас Апартмани|ah||||||24d|2wv|o
+Бајадера|h|||Патријарха Јоаникија 17V|||1th|2gt|o
+Вертиго|h|||Прве радио-станице 5|||1o3|2im|o
+Вила Булевар|mh|||Булевар ослобођења 145|||25i|2un|o
+Вила Вертиго|h|||Кружни пут Кијево 21ž|||1od|2i4|o
+Вила Симфонија|h||||||2dc|1z6|o
+Врачар ризорт|h|||Браничевска 17|11000||29p|2un|o
+Гарни Апарт К|h|||Сурчинска 102|11077||2cx|1x6|o
+Гарни Хотел Завичај|h|4||Облаковска 59|||29m|2s5|o
+Гарни хотел|h||||||2fz|2w3|o
+Дона|h|||Добановачки пут 44|||2of|21e|o
+Зедер|h|||Жељка Михајловића 2|||2mr|224|o
+Зира|h|||Рузвелтова 35|11000||2ds|2ya|o
+Калемегдан|ah||||||2gr|2q5|o
+Капитал хотел|h|4|||||2gj|2qe|o
+Клуб Топчидер|mh|||Милана Вујовића 3|||226|2nl|o
+Конак Јовање|mh||||||2bg|1sx|o
+Краун Плаза Београд|h|||Владимира Поповића 10|||2dy|2kt|o
+Лав|h|||Цара Душана 242|||2rb|26e|o
+Ливница|h|||Цариградска 23|||2gk|2vs|o
+Мажестик|h|||Обилићев венац 28|||2fj|2rp|o
+Мар|h|||Сурчинска 52|11077||2d9|1ya|o
+Мајдан|h|||Стојадина Мирковића 74|||248|361|o
+Меда апартман|mh||||||2cu|385|o
+Минт|h|||Кварнерска 4|||2a6|2ol|o
+Национал|h|||Аутопут за Загреб 5|||2it|275|o
+Обала|ah||||||1zt|41j|o
+Ози Бар хостел|ah||||||2fj|2v8|o
+Павиљони Енергопројект|mo||||||2w7|1vq|o
+Паспорт Гарни|h|||Јурија Гагарина 153a|11197||2br|27h|o
+Радмиловац|h|||Булевар револуције 91|||1ym|3q0|o
+Самачки хотел МУП|h||||||2bl|2q2|o
+Сан 011|ah||||||2q3|234|o
+Славија|h||||||2bw|2u1|o
+Слодес|h|||Борска 94f|||1z9|2sa|o
+Стадион|h|||Призренска 36a|||2q0|271|o
+Стерлинг|h|||Пазинска 31|||20r|2xr|o
+Студентско одмаралиште „Радојка Лакић”|ah|||Булевар патријарха Германа 201|||1iz|342|o
+Сучевић|h||||||1o4|33o|o
+Трим|h|||Кнеза Вишеслава 70d|||222|2j4|o
+Фортуна|h||||||2xu|1qy|o
+Хабитат|ah|||Кнеза Милоша 4|11000||2dv|2t6|o
+Хотел Балкан|h|4|||||2f4|2s0|o
+Хотел Бристол|h|5||Карађорђева 50|||2ew|2pw|o
+Хотел Возарев|h|||Поп Стојанова 16|||2aj|30b|o
+Хотел Карабурма|ah|||Стевана Дукића 2|||2fc|37q|o
+Хотел М|h|||Булевар ослобођења 56a|||22h|2wh|o
+Хотел Москва|h|4||Теразије 20|||2ex|2s6|o
+Хотел Н|h|||Билећка 57|11000||225|2xi|o
+Хотел Невски|h|4||Венизелосова 24a|||2gv|2ud|o
+Хотел Орашац|h|||Луке Војводића 25n|11090||1wy|2kl|o
+Хотел Праг|h|3||Краљице Наталије 27|||2ee|2ry|o
+Хотел Србија|h|||Устаничка 127c|11050||270|31u|o
+Центар Балашевић|h|||Мишка Крањца 17a|||1w9|2of|o
+Чарапићев брест|h||||||1ib|38y|o
+Villa Belgrade|ap||6|Мехмеда Соколовића 50a|11120||2bs|326|mo
+Дивљи рај|ap||3||||24k|3ff|mo
+Apartman Pahira|ap||2|Чика Љубина 15|11000||2g5|2rk|mo
+Apartment Story Beograd|ap||1|Николе Чупића 2|11050||28x|330|mo
+Ada Harmony|ch||||||29r|2d4|mo
+Airport Apartments|ap|||Пешчарска 18|||2ae|1yl|mo
+Airport Rest Apartments|ap|||Мајаковског 36|||2c9|1sf|mo
+Airport View Apartments|ap|||Његошева 21|||2bz|1pf|mo
+Apartman Aries|ap|||Патријарха Варнаве 13|11000||2ai|2vu|mo
+Apartmani Chess|ap||||||2bq|2r2|mo
+Apartment Lola|ap|||Скадарска 6|||2ft|2su|mo
+Apartment Marija|ap||||||2fx|2ro|mo
+Appartement touristique (nom non renseigné)|ap||||||2cm|2r1|mo
+Appartement touristique (nom non renseigné)|ap||||||292|39l|mo
+Appartement touristique (nom non renseigné)|ap||||||2bo|2px|mo
+Appartement touristique (nom non renseigné)|ap|||Матице српске 56|||27k|3c6|mo
+Appartement touristique (nom non renseigné)|ap||||||24y|31y|mo
+Appartement touristique (nom non renseigné)|ap||||||2fv|2ra|mo
+Appartement touristique (nom non renseigné)|ap||||||2no|21r|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||23b|3c8|mo
+Belgrade hills|ap|||Волгина 25a|||2dl|345|mo
+Elementi Dorćol|ap||||||2gv|2vg|mo
+Funky House|ap||||||2a7|2vt|mo
+Garsonjera Zvezdara|ap||||||2d2|2zy|mo
+Heritage Apartment Belgrade|ap||||||2i9|2r4|mo
+Hidden Gem|ap|||Атинска 3|||22z|2rj|mo
+Hôtel (nom non renseigné)|h||||||1l1|3nn|mo
+Hôtel (nom non renseigné)|h||||||2g7|2su|mo
+Hôtel (nom non renseigné)|h||||||1vg|3wm|mo
+Imperia Apartments|ap|||Краљевића Марка 4|||2f2|2q6|mo
+Jankovic apartments|ap||||||2cn|3a5|mo
+Jelena's Flat|ap|||Булевар деспота Стефана 91A|||2g5|2wg|mo
+Kennedy|ap||||||2fn|2g7|mo
+Kezman City Apartments|ap|||Теразије 42|||2ef|2sh|mo
+LEGACY apartments|ap|||Косовска 39|11000||2es|2tu|mo
+Libero Apartmani|ap||||||2a1|1ja|mo
+M&M Downtown Apartment|ap|||Краљице Наталије 17|11000||2ek|2ru|mo
+Maison d'hôtes (nom non renseigné)|mh||||||26z|2we|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2fh|2ts|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2q2|21c|mo
+Nada's Apartment|ap|||Господар Јевремова 32a|||2gy|2s2|mo
+Queen's Panorama|ap|||Нова 114 6a|11000||2iy|3h8|mo
+Slavija Space|ap||||||2bp|2t0|mo
+Sleep n' Drive|ap||||||291|2wm|mo
+Small & Sweet apartments|ap||||||2ch|320|mo
+Tatjana apartment|ap||||||2gz|2qk|mo
+Vila Elena|ap||||||2n7|29e|mo
+Villa Forest|ap|||Ружино дрво 5|||2jb|28g|mo
+moj stan|ap|||Боре Марковића 13|11000||26a|2h0|mo
+Šmestejna jedinica|ap||||||268|2f7|mo
+Апартмани Гранд Ада|ap||||||26a|296|mo
+Пиа апартман|ap|||Новобеоградских градитеља 21|11077||2b9|1vw|mo
+Централ парк апартман|ap|||Студентски трг 21|11000||2h0|2r8|mo

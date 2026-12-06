@@ -1,0 +1,5 @@
+@rs_indjija|44.9|19.9|rs|Инђија
+Хотел Гранд|h|2|26|Војводе Степе 2|22320||153|1ec|o
+Hotel Hogo|h|||Војводе Степе 32|22320||15s|1fl|o
+Monogram lux|h|||Новосадски пут 2|22320||174|1aj|o
+Chalet (nom non renseigné)|ch||||||1c5|22y|mo

@@ -1,0 +1,44 @@
+@rs_opshtinanovavarosh|43.2|19.5|rs|Општина Нова Варош
+Apartman NECA|mo||||||1qc|2ue|o
+Apartmani Gakić|mh|||Златарска 11|||1wx|2gr|o
+Apartmani Rvović|mh|||Златарска 5|||1x1|2gm|o
+Dacovića konaci|mh|||Др Радована Ршумовића 17|||3a3|2ak|o
+Domaćinstvo Luković|mh||||||1l8|34f|o
+Gnezdo va|mh||||||1vd|2h4|o
+La familia Ostojic|mo||||||1qb|2um|o
+Motel/Restoran MS|mo|||Магистрални пут 234|||217|1ph|o
+Nana Apartmani|mh||||||1y9|2fa|o
+Odmaralište Lane Zlatar|mh||||||1y4|2fu|o
+Sobe Slava Ranitovic|mo||||||1ri|2x4|o
+Vila Lenka|mo||||||1rc|2wo|o
+Zlatarska kruna|mh||||||1ue|2hf|o
+Zlatarske brvnare|mh||||||1ym|2fm|o
+Zlatarski Dar|mh|||Николе Тесле 1|||20j|2g5|o
+Вила Јелена|mh|||Златарска 15b|||1x5|2h5|o
+Вила Златарка|mh||||||1vi|2h1|o
+Вила Тртовић|mo||||||1rh|2xe|o
+Златарска Пахуља|mh|||Златарска 3|||1x3|2gk|o
+Златарски бисери|h|||Златарска 19|||1wt|2hd|o
+Златарски златник|h|||Златарска 6|31320||1wx|2ge|o
+Златарски сан|mh|||Браће Југовића 8|||1tf|2ij|o
+Златарско Језеро Мотел|h||||||2d9|2em|o
+Конак Вук|mh|||Златарска 21|||1wn|2hg|o
+Милешева|h|||Рифата Бурџевића Трша 19|||1ij|133|o
+Панорама|h|||Златарска 8|||1wn|2gv|o
+РХ Центар Златар|h|||Центар 20|||1tb|2j1|o
+Apartmani Zlatar|ap||||||1xg|2hm|mo
+Appartement touristique (nom non renseigné)|ap|||Златарска 19e|||1wq|2hh|mo
+BIS apartmani|ap||||||179|12a|mo
+Chalet (nom non renseigné)|ch||||||2es|26h|mo
+Holiday home|ch||||||2as|2nc|mo
+Hôtel (nom non renseigné)|h|||Владимира Перића Валтера 2|||1h2|16j|mo
+Hôtel (nom non renseigné)|h||||||1ch|103|mo
+Ljubis  Zlatibor serbia|ch||||||3ao|28o|mo
+Previja|ch|5||Љубишки пут 47|||3bs|23p|mo
+Tarsa kuća na jezeru|ap|||Заселак Василићи 121|||2e3|2w6|mo
+Uvačko jezero|ap|||Заселак Ћировићи 4|||1kw|37p|mo
+Vikendica Zlatarsko jezero|ch||||||2e9|2ng|mo
+Vile porodice Kokić Zlatarsko jezero|ch||||||2fm|2ki|mo
+Village Zlatar|ch||||||2mz|1rl|mo
+Đurinovići|ap||||||1ky|37t|mo
+Шумарска кућа|ch||||||1l1|2f4|mo

@@ -1,0 +1,10 @@
+@rs_boljevtsi|44.5|19.8|rs|Бољевци
+Šapa Inn - hotel za pse|h|||Шиљина 9|11275||1p6|3ab|o
+Обедска бара|h||||||1td|1ft|o
+Обреновац|h||||||176|36w|o
+Хотел Светионик|h|||Забрешких партизана 30|||1cm|310|o
+Chalet (nom non renseigné)|ch||||||1o5|3as|mo
+Chalet (nom non renseigné)|ch||||||1o4|3a7|mo
+Chalet (nom non renseigné)|ch||||||1o0|39n|mo
+Дубоко|ap|||Лимска 1|||19e|3rq|mo
+Липов сокак|ch|||Дрењански крај 37|||14n|3yn|mo

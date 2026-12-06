@@ -1,0 +1,54 @@
+@rs_zlatibor|43.5|19.5|rs|Zlatibor
+Златибор Мона|h|4|120|Миладина Пећинара 21|31315||1qy|1ix|o
+Agape|h|3|46|Спортова 34|31315||1rl|1lc|o
+21st Century Zlatibor Residence|h||||||1sg|1jb|o
+All Seasons Residence|h||||||1sc|1k6|o
+Apartman Nina|mh||||||1qx|1hh|o
+BOR Hotel by Karisma|h|||Дринске дивизије 40|31315||1rv|1hw|o
+Blue house|h|||Јованке Јефтановић 56|31315||1sa|1i2|o
+Domaci kutak|h||||||1s8|1ht|o
+Dunav Turist|h||||||1qe|1j4|o
+Hemel Resorts|h||||||1up|1fq|o
+Hotel & Spa IDILA|h|||Јованке Јефтановић 8|31315||1qx|1hx|o
+Konačište Zlatni Dvor|h|||Јованке Јефтановић 85|31315||1rx|1hp|o
+Kristal|h||||||1r6|1gw|o
+Lakeside Zlatibor|h||||||1qk|1j1|o
+Monix Club|mo|||Нарциса 29|31315||1qr|1fw|o
+Narcis MUP|h|||Панта Мијаиловића 5|||1rf|1jb|o
+Odmaralište BIA|h|||Панта Мијаиловића 3|||1ra|1jb|o
+Queen of Zlatibor|h|||Јованке Јефтановић 119|31315||1sr|1hw|o
+Romantika|h|||Ерска 16|31315||1s7|1ic|o
+VIP Casa Club Recepcija|h||||||1rp|1i4|o
+Vila Borova|h||||||1qt|1hk|o
+Vila Dukić|h|||Нарциса 28|31315||1qv|1fz|o
+Vila Đokić|h|||Гајеви 154|||1lj|1qg|o
+Wild nest|mh||||||1jt|1qf|o
+Јокино Врело|mh||||||26n|1pc|o
+Гранд хотел Торник|h|||Алексе Поповића 2|31315||1p4|1i4|o
+Дабић|mh|||Ерска 14|31315||1s6|1if|o
+Дечије одмаралиште Голија|ah|||Панта Мијаиловића 10|31315||1s5|1jq|o
+Зеленкада|h|||Краља Александра Обреновића 71|||1qe|1lp|o
+Златибор|h|||Миладина Пећинара 31a|31315||1qt|1j3|o
+Клуб Сателит Златибор|h|||Бачијска 3|31315||1qu|1h0|o
+Конак под јабуком|mh||||||1ph|1z2|o
+Мир|h|||Јованке Јефтановић BB|||1sz|1i1|o
+Палисад|h|||Миладина Пећинара 3|||1rl|1k2|o
+Хотел Олимп|h|||Миладина Пећинара 1a|||1ra|1lc|o
+Apartmani Šišarka|ap||7|Миладина Пећинара 74|31315||1qt|1in|mo
+Апартмани Дедић|ap||6|Катунска 12|31315||1qm|1gw|mo
+Вила Крчмар|ap||3|Равногорска 30|31315||1ts|1h5|mo
+Apartman ARIA & SPA|ap||2|Јелена Анжујска 3|||1rn|1nm|mo
+Apartman LA VISTA & SPA Zlatibor|ap||2|Rujanska 40|31315||1rq|1gk|mo
+Vila Zlatibor Tornik|ch||2|Драгана Кондића 15|||1ci|176|mo
+Apartmani Prestiž|ap||||||1t5|1mm|mo
+Apartment Awakened Serenity|ap|1||Миладина Пећинара 68|31315||1qz|1in|mo
+Apartments Jeca|ap|||Narcisa 17|||1qw|1gf|mo
+Appartement touristique (nom non renseigné)|ap|||Петра Мићића 13|31315||1sc|1k2|mo
+Casa Mila|ch|||Бошка Жиловића 28|||1ko|1p5|mo
+Ivana|ap||||||1tl|1j5|mo
+Lovely apartments|ap||||||1lj|1p4|mo
+Vila Meridijan|ap|||Осаћанска 7|||1ru|1gt|mo
+Villa Reset|ap||||||27b|1ot|mo
+Апартман М&С|ap|||Рујанска 7b|31315||1qg|1hn|mo
+Апартман Р1|ap|||Црвених божура 1|||1u8|1jg|mo
+Апартмани „Катарина”|ap|||Катунска 6|31315||1qr|1h0|mo

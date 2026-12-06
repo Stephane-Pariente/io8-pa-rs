@@ -1,0 +1,18 @@
+@rs_lekovac|42.7|21.6|rs|Lekovac
+Abc|h|4|||||2a5|2o0|o
+Apartmani Asterix|h|||Боре Станковића 37|||29d|2nc|o
+Bella Nella|h|||Томе Костића 35b|||2c3|2x7|o
+Caja sarlince|h||||||3ck|1ux|o
+Central Inn|h||||||28h|2uj|o
+Etno Brvnara Groš|h|||Светозара Милетића 56|||2cm|2kb|o
+Hajat|h|||Јужноморавских бригада 210|16000||2c8|2li|o
+Kompleks Apostolović|ah|||Симе Погачаревића 5|||289|2tw|o
+Park|h||||||2as|2uf|o
+Prestige|h||||||2b3|2ik|o
+Zyra|h||||||2a4|2o0|o
+Лесковац|h||||||2a8|2nu|o
+Хотел Јустинијана- Царичин град|h|||8. новембра 2|||1o4|12g|o
+Хотел Влаина|h|||Заселак Кукавица 1|||105|2hp|o
+хотел Грозд|h|||Бранислава Нушића 34|||21b|44k|o
+Auberge de jeunesse (nom non renseigné)|ah||||||2al|2my|mo
+Hôtel (nom non renseigné)|h||||||24e|320|mo
